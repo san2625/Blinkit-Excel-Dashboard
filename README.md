@@ -17,6 +17,11 @@ The primary objectives of this project are:
 - Create an interactive dashboard using Excel
 
 
+## Dashboard Preview
+
+<img width="100%" alt="Blinkit Analysis Dashboard" src="Dashboard.png">
+
+
 ## Tools & Skills Used
 - Microsoft Excel
 - Pivot Tables
